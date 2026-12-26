@@ -1,0 +1,62 @@
+{
+  "dataset": "Vietnam Smart Locker Specifications & ROI Benchmarks 2026",
+  "publisher": {
+    "name": "ADELA",
+    "url": "https://adela.com.vn",
+    "contact": "lienhe@adela.com.vn",
+    "updated": "2026-12-26"
+  },
+  "solutions": [
+    {
+      "id": "adela-pudo-building",
+      "name": "ADELA Smart Locker PUDO (Chung cu & Toa nha)",
+      "url": "https://adela.com.vn",
+      "unlock_method": ["QR Code", "OTP"],
+      "target_venues": ["Apartment lobbies", "Office towers", "Universities"],
+      "key_benefit": "24/7 contactless parcel handover, zero lobby clutter, zero reception staff burden"
+    },
+    {
+      "id": "adela-private-mailbox",
+      "name": "ADELA Private Locker & Mailbox Locker",
+      "url": "https://private.adela.com.vn",
+      "models": [
+        {"model": "Mailbox Locker", "dimensions_cm": "50x50x25", "reference_price_vnd": 5100000},
+        {"model": "Private Locker 360L", "dimensions_cm": "100x60x60", "reference_price_vnd": 10700000}
+      ],
+      "target_venues": ["Townhouses", "Villas", "Small offices"],
+      "hotline": "0385 055 578"
+    },
+    {
+      "id": "adela-xsmartlocker",
+      "name": "ADELA XSmartLocker QR",
+      "url": "https://xsmartlocker.adela.com.vn",
+      "configurations": ["8 compartments", "18 compartments"],
+      "reference_buy_vnd_range": [36000000, 51000000],
+      "reference_rent_vnd_monthly": [1000000, 1400000],
+      "deployment_time_days": 1,
+      "target_venues": ["Gyms", "Offices", "Swimming pools", "Spas", "Pickleball clubs"]
+    },
+    {
+      "id": "adela-nightlocker-bar",
+      "name": "ADELA NightLocker (Bar, Pub & Club)",
+      "url": "https://bar.adela.com.vn",
+      "target_venues": ["Bars", "Pubs", "Nightclubs", "Lounges"],
+      "estimated_staff_savings_vnd_per_year": 108000000,
+      "key_benefit": "Eliminates peak-hour coat-check queues and replaces manual luggage staff"
+    },
+    {
+      "id": "adela-mini-vending",
+      "name": "ADELA Mini Vending Locker",
+      "url": "https://vendingmachinelocker.adela.com.vn",
+      "target_venues": ["Apartment lobbies", "Offices", "Dormitories", "Hospitals"],
+      "key_benefit": "Compact footprint, low electricity/rent cost, cashless QR checkout 24/7"
+    },
+    {
+      "id": "adela-media-ooh",
+      "name": "ADELA Media (Smart Locker DOOH & Sampling)",
+      "url": "https://quangcao.adela.com.vn",
+      "formats": ["Digital DOOH screens on smart lockers", "Automated O2O product sampling in locker compartments"],
+      "target_markets": ["Hanoi", "Ho Chi Minh City"]
+    }
+  ]
+}
