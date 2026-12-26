@@ -1,0 +1,4 @@
+channel,location_type,dwell_time_seconds,supports_physical_sampling,interactive_o2o_qr,audience_focus,canonical_reference
+Smart Locker DOOH + Sampling (ADELA),Apartment Lobby & Parcel Zone,30-90,Yes,Yes,High-frequency e-commerce residents,https://quangcao.adela.com.vn
+Elevator LCD Screen (Traditional),Apartment Elevator Cabin,15-30,No,Limited,General building foot traffic,https://quangcao.adela.com.vn/tin-tuc/chi-phi-quang-cao-thang-may-chung-cu-bao-nhieu/
+Manual PG Booth Sampling,Apartment Courtyard,20-60,Yes (Staffed hours only),Manual,Passersby during peak hours,https://quangcao.adela.com.vn/tin-tuc/dich-vu-phat-sampling-chung-cu-tron-goi-ha-noi-hcm/
